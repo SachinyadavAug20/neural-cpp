@@ -1,0 +1,33 @@
+Start testing: Dec 10 15:35 IST
+----------------------------------------------------------
+1/1 Testing: unit_tests
+1/1 Test: unit_tests
+Command: "/home/sachin/learning/neuralnetwork/neural-cpp/build/neural_cpp_tests"
+Directory: /home/sachin/learning/neuralnetwork/neural-cpp/build
+"unit_tests" start time: Dec 10 15:35 IST
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+[==========] Running 3 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 3 tests from TensorTest
+[ RUN      ] TensorTest.Creation
+[       OK ] TensorTest.Creation (0 ms)
+[ RUN      ] TensorTest.Addition
+[       OK ] TensorTest.Addition (0 ms)
+[ RUN      ] TensorTest.Matmul
+[       OK ] TensorTest.Matmul (1302 ms)
+[----------] 3 tests from TensorTest (1302 ms total)
+
+[----------] Global test environment tear-down
+[==========] 3 tests from 1 test suite ran. (1302 ms total)
+[  PASSED  ] 3 tests.
+<end of output>
+Test time =   1.31 sec
+----------------------------------------------------------
+Test Passed.
+"unit_tests" end time: Dec 10 15:35 IST
+"unit_tests" time elapsed: 00:00:01
+----------------------------------------------------------
+
+End testing: Dec 10 15:35 IST

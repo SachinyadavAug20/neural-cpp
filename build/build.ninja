@@ -12,19 +12,14 @@
 
 # =============================================================================
 # Project: neural_cpp
-# Configurations: Debug
+# Configurations: 
 # =============================================================================
 
 #############################################
 # Minimal version of Ninja required by this file
 
-ninja_required_version = 1.5
+ninja_required_version = 1.8
 
-
-#############################################
-# Set configuration variable for custom commands.
-
-CONFIGURATION = Debug
 # =============================================================================
 # Include auxiliary files.
 
@@ -41,18 +36,50 @@ include CMakeFiles/rules.ninja
 
 cmake_ninja_workdir = /home/sachin/learning/neuralnetwork/neural-cpp/build/
 # =============================================================================
+# Object build statements for STATIC_LIBRARY target neural_cpp_lib
+
+
+#############################################
+# Order-only phony target for neural_cpp_lib
+
+build cmake_object_order_depends_target_neural_cpp_lib: phony || .
+
+build CMakeFiles/neural_cpp_lib.dir/src/nn/tensor.cpp.o: CXX_COMPILER__neural_cpp_lib_unscanned_ /home/sachin/learning/neuralnetwork/neural-cpp/src/nn/tensor.cpp || cmake_object_order_depends_target_neural_cpp_lib
+  DEP_FILE = CMakeFiles/neural_cpp_lib.dir/src/nn/tensor.cpp.o.d
+  FLAGS = -std=c++20 -Wall -Wextra
+  INCLUDES = -I/home/sachin/learning/neuralnetwork/neural-cpp/include
+  OBJECT_DIR = CMakeFiles/neural_cpp_lib.dir
+  OBJECT_FILE_DIR = CMakeFiles/neural_cpp_lib.dir/src/nn
+  TARGET_SUPPORT_DIR = CMakeFiles/neural_cpp_lib.dir
+
+
+# =============================================================================
+# Link build statements for STATIC_LIBRARY target neural_cpp_lib
+
+
+#############################################
+# Link the static library libneural_cpp_lib.a
+
+build libneural_cpp_lib.a: CXX_STATIC_LIBRARY_LINKER__neural_cpp_lib_ CMakeFiles/neural_cpp_lib.dir/src/nn/tensor.cpp.o
+  OBJECT_DIR = CMakeFiles/neural_cpp_lib.dir
+  POST_BUILD = :
+  PRE_LINK = :
+  TARGET_FILE = libneural_cpp_lib.a
+  TARGET_PDB = neural_cpp_lib.a.dbg
+  TARGET_SUPPORT_DIR = CMakeFiles/neural_cpp_lib.dir
+
+# =============================================================================
 # Object build statements for EXECUTABLE target neural_cpp
 
 
 #############################################
 # Order-only phony target for neural_cpp
 
-build cmake_object_order_depends_target_neural_cpp: phony || .
+build cmake_object_order_depends_target_neural_cpp: phony || cmake_object_order_depends_target_neural_cpp_lib
 
-build CMakeFiles/neural_cpp.dir/src/main.cpp.o: CXX_COMPILER__neural_cpp_unscanned_Debug /home/sachin/learning/neuralnetwork/neural-cpp/src/main.cpp || cmake_object_order_depends_target_neural_cpp
-  CONFIG = Debug
+build CMakeFiles/neural_cpp.dir/src/main.cpp.o: CXX_COMPILER__neural_cpp_unscanned_ /home/sachin/learning/neuralnetwork/neural-cpp/src/main.cpp || cmake_object_order_depends_target_neural_cpp
   DEP_FILE = CMakeFiles/neural_cpp.dir/src/main.cpp.o.d
-  FLAGS = -g -std=c++20 -Wall -Wextra
+  FLAGS = -std=c++20
   INCLUDES = -I/home/sachin/learning/neuralnetwork/neural-cpp/include
   OBJECT_DIR = CMakeFiles/neural_cpp.dir
   OBJECT_FILE_DIR = CMakeFiles/neural_cpp.dir/src
@@ -66,17 +93,65 @@ build CMakeFiles/neural_cpp.dir/src/main.cpp.o: CXX_COMPILER__neural_cpp_unscann
 #############################################
 # Link the executable neural_cpp
 
-build neural_cpp: CXX_EXECUTABLE_LINKER__neural_cpp_Debug CMakeFiles/neural_cpp.dir/src/main.cpp.o
-  CONFIG = Debug
+build neural_cpp: CXX_EXECUTABLE_LINKER__neural_cpp_ CMakeFiles/neural_cpp.dir/src/main.cpp.o | libneural_cpp_lib.a || libneural_cpp_lib.a
   DEP_FILE = CMakeFiles/neural_cpp.dir/link.d
-  FLAGS = -g
   LINK_FLAGS = -Wl,--dependency-file=CMakeFiles/neural_cpp.dir/link.d
+  LINK_LIBRARIES = libneural_cpp_lib.a
   OBJECT_DIR = CMakeFiles/neural_cpp.dir
   POST_BUILD = :
   PRE_LINK = :
   TARGET_FILE = neural_cpp
   TARGET_PDB = neural_cpp.dbg
   TARGET_SUPPORT_DIR = CMakeFiles/neural_cpp.dir
+
+# =============================================================================
+# Object build statements for EXECUTABLE target neural_cpp_tests
+
+
+#############################################
+# Order-only phony target for neural_cpp_tests
+
+build cmake_object_order_depends_target_neural_cpp_tests: phony || cmake_object_order_depends_target_neural_cpp_lib
+
+build CMakeFiles/neural_cpp_tests.dir/test/test.cpp.o: CXX_COMPILER__neural_cpp_tests_unscanned_ /home/sachin/learning/neuralnetwork/neural-cpp/test/test.cpp || cmake_object_order_depends_target_neural_cpp_tests
+  DEFINES = -DGTEST_LINKED_AS_SHARED_LIBRARY=1
+  DEP_FILE = CMakeFiles/neural_cpp_tests.dir/test/test.cpp.o.d
+  FLAGS = -std=c++20 -Wall -Wextra
+  INCLUDES = -I/home/sachin/learning/neuralnetwork/neural-cpp/include
+  OBJECT_DIR = CMakeFiles/neural_cpp_tests.dir
+  OBJECT_FILE_DIR = CMakeFiles/neural_cpp_tests.dir/test
+  TARGET_SUPPORT_DIR = CMakeFiles/neural_cpp_tests.dir
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target neural_cpp_tests
+
+
+#############################################
+# Link the executable neural_cpp_tests
+
+build neural_cpp_tests: CXX_EXECUTABLE_LINKER__neural_cpp_tests_ CMakeFiles/neural_cpp_tests.dir/test/test.cpp.o | libneural_cpp_lib.a /usr/lib/libgtest_main.so.1.18.0 /usr/lib/libgtest.so.1.18.0 || libneural_cpp_lib.a
+  DEP_FILE = CMakeFiles/neural_cpp_tests.dir/link.d
+  LINK_FLAGS = -Wl,--dependency-file=CMakeFiles/neural_cpp_tests.dir/link.d
+  LINK_LIBRARIES = libneural_cpp_lib.a  /usr/lib/libgtest_main.so.1.18.0  /usr/lib/libgtest.so.1.18.0
+  OBJECT_DIR = CMakeFiles/neural_cpp_tests.dir
+  POST_BUILD = :
+  PRE_LINK = :
+  TARGET_FILE = neural_cpp_tests
+  TARGET_PDB = neural_cpp_tests.dbg
+  TARGET_SUPPORT_DIR = CMakeFiles/neural_cpp_tests.dir
+
+
+#############################################
+# Utility command for test
+
+build CMakeFiles/test.util: CUSTOM_COMMAND
+  COMMAND = cd /home/sachin/learning/neuralnetwork/neural-cpp/build && /usr/bin/ctest
+  DESC = Running tests...
+  pool = console
+  restat = 1
+
+build test: phony CMakeFiles/test.util
 
 
 #############################################
@@ -104,12 +179,20 @@ build rebuild_cache: phony CMakeFiles/rebuild_cache.util
 
 
 #############################################
+# Build dependencies for test unit_tests
+
+build test_prep/unit_tests: phony neural_cpp_tests
+
+
+#############################################
 # Build dependencies for all tests
 
-build test_prep/all: phony
+build test_prep/all: phony test_prep/unit_tests
 
 # =============================================================================
 # Target aliases.
+
+build neural_cpp_lib: phony libneural_cpp_lib.a
 
 # =============================================================================
 # Folder targets.
@@ -119,23 +202,37 @@ build test_prep/all: phony
 #############################################
 # Folder: /home/sachin/learning/neuralnetwork/neural-cpp/build
 
-build all: phony neural_cpp
+build all: phony libneural_cpp_lib.a neural_cpp neural_cpp_tests
 
 # =============================================================================
 # Built-in targets
 
 
 #############################################
+# Phony target to force glob verification run.
+
+build /home/sachin/learning/neuralnetwork/neural-cpp/build/CMakeFiles/VerifyGlobs.cmake_force: phony
+
+
+#############################################
+# Re-run CMake to check if globbed directories changed.
+
+build /home/sachin/learning/neuralnetwork/neural-cpp/build/CMakeFiles/cmake.verify_globs: VERIFY_GLOBS | /home/sachin/learning/neuralnetwork/neural-cpp/build/CMakeFiles/VerifyGlobs.cmake_force
+  pool = console
+  restat = 1
+
+
+#############################################
 # Re-run CMake if any of its inputs changed.
 
-build build.ninja /home/sachin/learning/neuralnetwork/neural-cpp/build/cmake_install.cmake: RERUN_CMAKE | /home/sachin/learning/neuralnetwork/neural-cpp/CMakeLists.txt /usr/share/cmake/Modules/CMakeCXXInformation.cmake /usr/share/cmake/Modules/CMakeCommonLanguageInclude.cmake /usr/share/cmake/Modules/CMakeGenericSystem.cmake /usr/share/cmake/Modules/CMakeInitializeConfigs.cmake /usr/share/cmake/Modules/CMakeLanguageInformation.cmake /usr/share/cmake/Modules/CMakeSystemSpecificInformation.cmake /usr/share/cmake/Modules/CMakeSystemSpecificInitialize.cmake /usr/share/cmake/Modules/Compiler/CMakeCommonCompilerMacros.cmake /usr/share/cmake/Modules/Compiler/GNU-CXX.cmake /usr/share/cmake/Modules/Compiler/GNU.cmake /usr/share/cmake/Modules/Internal/CMakeCXXLinkerInformation.cmake /usr/share/cmake/Modules/Internal/CMakeCommonLinkerInformation.cmake /usr/share/cmake/Modules/Linker/GNU-CXX.cmake /usr/share/cmake/Modules/Linker/GNU.cmake /usr/share/cmake/Modules/Platform/Linker/GNU.cmake /usr/share/cmake/Modules/Platform/Linker/Linux-GNU-CXX.cmake /usr/share/cmake/Modules/Platform/Linker/Linux-GNU.cmake /usr/share/cmake/Modules/Platform/Linux-GNU-CXX.cmake /usr/share/cmake/Modules/Platform/Linux-GNU.cmake /usr/share/cmake/Modules/Platform/Linux-Initialize.cmake /usr/share/cmake/Modules/Platform/Linux.cmake /usr/share/cmake/Modules/Platform/UnixPaths.cmake CMakeCache.txt CMakeFiles/4.5.1/CMakeCXXCompiler.cmake CMakeFiles/4.5.1/CMakeSystem.cmake
+build build.ninja /home/sachin/learning/neuralnetwork/neural-cpp/build/cmake_install.cmake /home/sachin/learning/neuralnetwork/neural-cpp/build/CTestTestfile.cmake: RERUN_CMAKE /home/sachin/learning/neuralnetwork/neural-cpp/build/CMakeFiles/cmake.verify_globs | /home/sachin/learning/neuralnetwork/neural-cpp/CMakeLists.txt /home/sachin/learning/neuralnetwork/neural-cpp/build/CMakeFiles/VerifyGlobs.cmake /usr/lib/cmake/GTest/GTestConfig.cmake /usr/lib/cmake/GTest/GTestConfigVersion.cmake /usr/lib/cmake/GTest/GTestTargets-none.cmake /usr/lib/cmake/GTest/GTestTargets.cmake /usr/share/cmake/Modules/CMakeCXXInformation.cmake /usr/share/cmake/Modules/CMakeCommonLanguageInclude.cmake /usr/share/cmake/Modules/CMakeFindDependencyMacro.cmake /usr/share/cmake/Modules/CMakeGenericSystem.cmake /usr/share/cmake/Modules/CMakeInitializeConfigs.cmake /usr/share/cmake/Modules/CMakeLanguageInformation.cmake /usr/share/cmake/Modules/CMakeSystemSpecificInformation.cmake /usr/share/cmake/Modules/CMakeSystemSpecificInitialize.cmake /usr/share/cmake/Modules/CheckCXXSourceCompiles.cmake /usr/share/cmake/Modules/CheckIncludeFileCXX.cmake /usr/share/cmake/Modules/CheckLibraryExists.cmake /usr/share/cmake/Modules/Compiler/CMakeCommonCompilerMacros.cmake /usr/share/cmake/Modules/Compiler/GNU-CXX.cmake /usr/share/cmake/Modules/Compiler/GNU.cmake /usr/share/cmake/Modules/FindGTest.cmake /usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake /usr/share/cmake/Modules/FindPackageMessage.cmake /usr/share/cmake/Modules/FindThreads.cmake /usr/share/cmake/Modules/GoogleTest.cmake /usr/share/cmake/Modules/Internal/CMakeCXXLinkerInformation.cmake /usr/share/cmake/Modules/Internal/CMakeCommonLinkerInformation.cmake /usr/share/cmake/Modules/Internal/CheckCommon.cmake /usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake /usr/share/cmake/Modules/Linker/GNU-CXX.cmake /usr/share/cmake/Modules/Linker/GNU.cmake /usr/share/cmake/Modules/Platform/Linker/GNU.cmake /usr/share/cmake/Modules/Platform/Linker/Linux-GNU-CXX.cmake /usr/share/cmake/Modules/Platform/Linker/Linux-GNU.cmake /usr/share/cmake/Modules/Platform/Linux-GNU-CXX.cmake /usr/share/cmake/Modules/Platform/Linux-GNU.cmake /usr/share/cmake/Modules/Platform/Linux-Initialize.cmake /usr/share/cmake/Modules/Platform/Linux.cmake /usr/share/cmake/Modules/Platform/UnixPaths.cmake CMakeCache.txt CMakeFiles/4.5.1/CMakeCXXCompiler.cmake CMakeFiles/4.5.1/CMakeSystem.cmake
   pool = console
 
 
 #############################################
 # A missing CMake input file is not an error.
 
-build /home/sachin/learning/neuralnetwork/neural-cpp/CMakeLists.txt /usr/share/cmake/Modules/CMakeCXXInformation.cmake /usr/share/cmake/Modules/CMakeCommonLanguageInclude.cmake /usr/share/cmake/Modules/CMakeGenericSystem.cmake /usr/share/cmake/Modules/CMakeInitializeConfigs.cmake /usr/share/cmake/Modules/CMakeLanguageInformation.cmake /usr/share/cmake/Modules/CMakeSystemSpecificInformation.cmake /usr/share/cmake/Modules/CMakeSystemSpecificInitialize.cmake /usr/share/cmake/Modules/Compiler/CMakeCommonCompilerMacros.cmake /usr/share/cmake/Modules/Compiler/GNU-CXX.cmake /usr/share/cmake/Modules/Compiler/GNU.cmake /usr/share/cmake/Modules/Internal/CMakeCXXLinkerInformation.cmake /usr/share/cmake/Modules/Internal/CMakeCommonLinkerInformation.cmake /usr/share/cmake/Modules/Linker/GNU-CXX.cmake /usr/share/cmake/Modules/Linker/GNU.cmake /usr/share/cmake/Modules/Platform/Linker/GNU.cmake /usr/share/cmake/Modules/Platform/Linker/Linux-GNU-CXX.cmake /usr/share/cmake/Modules/Platform/Linker/Linux-GNU.cmake /usr/share/cmake/Modules/Platform/Linux-GNU-CXX.cmake /usr/share/cmake/Modules/Platform/Linux-GNU.cmake /usr/share/cmake/Modules/Platform/Linux-Initialize.cmake /usr/share/cmake/Modules/Platform/Linux.cmake /usr/share/cmake/Modules/Platform/UnixPaths.cmake CMakeCache.txt CMakeFiles/4.5.1/CMakeCXXCompiler.cmake CMakeFiles/4.5.1/CMakeSystem.cmake: phony
+build /home/sachin/learning/neuralnetwork/neural-cpp/CMakeLists.txt /home/sachin/learning/neuralnetwork/neural-cpp/build/CMakeFiles/VerifyGlobs.cmake /usr/lib/cmake/GTest/GTestConfig.cmake /usr/lib/cmake/GTest/GTestConfigVersion.cmake /usr/lib/cmake/GTest/GTestTargets-none.cmake /usr/lib/cmake/GTest/GTestTargets.cmake /usr/share/cmake/Modules/CMakeCXXInformation.cmake /usr/share/cmake/Modules/CMakeCommonLanguageInclude.cmake /usr/share/cmake/Modules/CMakeFindDependencyMacro.cmake /usr/share/cmake/Modules/CMakeGenericSystem.cmake /usr/share/cmake/Modules/CMakeInitializeConfigs.cmake /usr/share/cmake/Modules/CMakeLanguageInformation.cmake /usr/share/cmake/Modules/CMakeSystemSpecificInformation.cmake /usr/share/cmake/Modules/CMakeSystemSpecificInitialize.cmake /usr/share/cmake/Modules/CheckCXXSourceCompiles.cmake /usr/share/cmake/Modules/CheckIncludeFileCXX.cmake /usr/share/cmake/Modules/CheckLibraryExists.cmake /usr/share/cmake/Modules/Compiler/CMakeCommonCompilerMacros.cmake /usr/share/cmake/Modules/Compiler/GNU-CXX.cmake /usr/share/cmake/Modules/Compiler/GNU.cmake /usr/share/cmake/Modules/FindGTest.cmake /usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake /usr/share/cmake/Modules/FindPackageMessage.cmake /usr/share/cmake/Modules/FindThreads.cmake /usr/share/cmake/Modules/GoogleTest.cmake /usr/share/cmake/Modules/Internal/CMakeCXXLinkerInformation.cmake /usr/share/cmake/Modules/Internal/CMakeCommonLinkerInformation.cmake /usr/share/cmake/Modules/Internal/CheckCommon.cmake /usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake /usr/share/cmake/Modules/Linker/GNU-CXX.cmake /usr/share/cmake/Modules/Linker/GNU.cmake /usr/share/cmake/Modules/Platform/Linker/GNU.cmake /usr/share/cmake/Modules/Platform/Linker/Linux-GNU-CXX.cmake /usr/share/cmake/Modules/Platform/Linker/Linux-GNU.cmake /usr/share/cmake/Modules/Platform/Linux-GNU-CXX.cmake /usr/share/cmake/Modules/Platform/Linux-GNU.cmake /usr/share/cmake/Modules/Platform/Linux-Initialize.cmake /usr/share/cmake/Modules/Platform/Linux.cmake /usr/share/cmake/Modules/Platform/UnixPaths.cmake CMakeCache.txt CMakeFiles/4.5.1/CMakeCXXCompiler.cmake CMakeFiles/4.5.1/CMakeSystem.cmake: phony
 
 
 #############################################

@@ -1,3 +1,13 @@
 # ninja log v7
-1	707	1796889257719202225	CMakeFiles/neural_cpp.dir/src/main.cpp.o	a8408bfa597add9a
-708	823	1796889258426246745	neural_cpp	73495831245f6ea6
+2	21	1796896938432407948	/home/sachin/learning/neuralnetwork/neural-cpp/build/CMakeFiles/cmake.verify_globs	f7d2023ede65fd4e
+32	835	1796895858935826728	CMakeFiles/neural_cpp.dir/src/main.cpp.o	414f41aea3863b11
+13	965	1796895693960977092	CMakeFiles/neural_cpp.dir/src/nn/tensor.cpp.o	ef827e6c681ef415
+835	947	1796895859738829218	neural_cpp	8f42b3281348f90e
+1	14	1796896944580442378	/home/sachin/learning/neuralnetwork/neural-cpp/build/CMakeFiles/cmake.verify_globs	f7d2023ede65fd4e
+15	1351	1796896944594808873	CMakeFiles/neural_cpp.dir/src/main.cpp.o	ec964131b00bf2b5
+15	1694	1796896944594442456	CMakeFiles/neural_cpp_lib.dir/src/nn/tensor.cpp.o	d8fa08cae4b0cb05
+1694	1940	1796896946273451832	libneural_cpp_lib.a	9a77fbe5650ebfa5
+1940	2060	1796896946519453204	neural_cpp	3b509384807d1efa
+15	2649	1796896944594981939	CMakeFiles/neural_cpp_tests.dir/test/test.cpp.o	92c56935192911d0
+2650	2765	1796896947229457165	neural_cpp_tests	19ec84ccdc9efb39
+9	47	1796897083796183658	/home/sachin/learning/neuralnetwork/neural-cpp/build/CMakeFiles/cmake.verify_globs	f7d2023ede65fd4e

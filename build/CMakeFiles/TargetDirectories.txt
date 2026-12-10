@@ -1,0 +1,3 @@
+/home/sachin/learning/neuralnetwork/neural-cpp/build/CMakeFiles/neural_cpp.dir
+/home/sachin/learning/neuralnetwork/neural-cpp/build/CMakeFiles/edit_cache.dir
+/home/sachin/learning/neuralnetwork/neural-cpp/build/CMakeFiles/rebuild_cache.dir

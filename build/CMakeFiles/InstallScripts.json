@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/sachin/learning/neuralnetwork/neural-cpp/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

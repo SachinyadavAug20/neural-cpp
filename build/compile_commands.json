@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/sachin/learning/neuralnetwork/neural-cpp/build",
+  "command": "/usr/bin/c++ -I/home/sachin/learning/neuralnetwork/neural-cpp/include -g -std=c++20 -Wall -Wextra -o CMakeFiles/neural_cpp.dir/src/main.cpp.o -c /home/sachin/learning/neuralnetwork/neural-cpp/src/main.cpp",
+  "file": "/home/sachin/learning/neuralnetwork/neural-cpp/src/main.cpp",
+  "output": "/home/sachin/learning/neuralnetwork/neural-cpp/build/CMakeFiles/neural_cpp.dir/src/main.cpp.o"
+}
+]

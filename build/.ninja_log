@@ -1,13 +1,16 @@
 # ninja log v7
-2	21	1796896938432407948	/home/sachin/learning/neuralnetwork/neural-cpp/build/CMakeFiles/cmake.verify_globs	f7d2023ede65fd4e
-32	835	1796895858935826728	CMakeFiles/neural_cpp.dir/src/main.cpp.o	414f41aea3863b11
+0	12	1797060213280960362	/home/sachin/learning/neuralnetwork/neural-cpp/build/CMakeFiles/cmake.verify_globs	f7d2023ede65fd4e
+25	3919	1797060213307095437	CMakeFiles/neural_cpp.dir/src/main.cpp.o	ec964131b00bf2b5
 13	965	1796895693960977092	CMakeFiles/neural_cpp.dir/src/nn/tensor.cpp.o	ef827e6c681ef415
-835	947	1796895859738829218	neural_cpp	8f42b3281348f90e
-1	14	1796896944580442378	/home/sachin/learning/neuralnetwork/neural-cpp/build/CMakeFiles/cmake.verify_globs	f7d2023ede65fd4e
-15	1351	1796896944594808873	CMakeFiles/neural_cpp.dir/src/main.cpp.o	ec964131b00bf2b5
-15	1694	1796896944594442456	CMakeFiles/neural_cpp_lib.dir/src/nn/tensor.cpp.o	d8fa08cae4b0cb05
-1694	1940	1796896946273451832	libneural_cpp_lib.a	9a77fbe5650ebfa5
 1940	2060	1796896946519453204	neural_cpp	3b509384807d1efa
-15	2649	1796896944594981939	CMakeFiles/neural_cpp_tests.dir/test/test.cpp.o	92c56935192911d0
+24	4143	1797060213306836802	CMakeFiles/neural_cpp_lib.dir/src/nn/tensor.cpp.o	d8fa08cae4b0cb05
+1694	1940	1796896946273451832	libneural_cpp_lib.a	9a77fbe5650ebfa5
+26	5083	1797060213307932323	CMakeFiles/neural_cpp_tests.dir/test/test.cpp.o	92c56935192911d0
 2650	2765	1796896947229457165	neural_cpp_tests	19ec84ccdc9efb39
-9	47	1796897083796183658	/home/sachin/learning/neuralnetwork/neural-cpp/build/CMakeFiles/cmake.verify_globs	f7d2023ede65fd4e
+45	117	1797060246089676301	build.ninja	2b2f06b21d77bce9
+45	117	1797060246087676377	/home/sachin/learning/neuralnetwork/neural-cpp/build/cmake_install.cmake	2b2f06b21d77bce9
+45	117	1797060246088642614	/home/sachin/learning/neuralnetwork/neural-cpp/build/CTestTestfile.cmake	2b2f06b21d77bce9
+24	3364	1797060213304959395	CMakeFiles/neural_cpp_lib.dir/src/nn/modules/flatten.cpp.o	25af9d8e4701f12e
+24	3579	1797060213306511716	CMakeFiles/neural_cpp_lib.dir/src/nn/modules/relu.cpp.o	f9603c08f0af35c4
+24	3795	1797060213306154490	CMakeFiles/neural_cpp_lib.dir/src/nn/modules/linear.cpp.o	40f0ea9e931ad954
+2	20	1797060249971529273	/home/sachin/learning/neuralnetwork/neural-cpp/build/CMakeFiles/cmake.verify_globs	f7d2023ede65fd4e

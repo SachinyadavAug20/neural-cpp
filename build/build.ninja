@@ -44,6 +44,46 @@ cmake_ninja_workdir = /home/sachin/learning/neuralnetwork/neural-cpp/build/
 
 build cmake_object_order_depends_target_neural_cpp_lib: phony || .
 
+build CMakeFiles/neural_cpp_lib.dir/src/nn/modules/flatten.cpp.o: CXX_COMPILER__neural_cpp_lib_unscanned_ /home/sachin/learning/neuralnetwork/neural-cpp/src/nn/modules/flatten.cpp || cmake_object_order_depends_target_neural_cpp_lib
+  DEP_FILE = CMakeFiles/neural_cpp_lib.dir/src/nn/modules/flatten.cpp.o.d
+  FLAGS = -std=c++20 -Wall -Wextra
+  INCLUDES = -I/home/sachin/learning/neuralnetwork/neural-cpp/include
+  OBJECT_DIR = CMakeFiles/neural_cpp_lib.dir
+  OBJECT_FILE_DIR = CMakeFiles/neural_cpp_lib.dir/src/nn/modules
+  TARGET_SUPPORT_DIR = CMakeFiles/neural_cpp_lib.dir
+
+build CMakeFiles/neural_cpp_lib.dir/src/nn/modules/linear.cpp.o: CXX_COMPILER__neural_cpp_lib_unscanned_ /home/sachin/learning/neuralnetwork/neural-cpp/src/nn/modules/linear.cpp || cmake_object_order_depends_target_neural_cpp_lib
+  DEP_FILE = CMakeFiles/neural_cpp_lib.dir/src/nn/modules/linear.cpp.o.d
+  FLAGS = -std=c++20 -Wall -Wextra
+  INCLUDES = -I/home/sachin/learning/neuralnetwork/neural-cpp/include
+  OBJECT_DIR = CMakeFiles/neural_cpp_lib.dir
+  OBJECT_FILE_DIR = CMakeFiles/neural_cpp_lib.dir/src/nn/modules
+  TARGET_SUPPORT_DIR = CMakeFiles/neural_cpp_lib.dir
+
+build CMakeFiles/neural_cpp_lib.dir/src/nn/modules/module.cpp.o: CXX_COMPILER__neural_cpp_lib_unscanned_ /home/sachin/learning/neuralnetwork/neural-cpp/src/nn/modules/module.cpp || cmake_object_order_depends_target_neural_cpp_lib
+  DEP_FILE = CMakeFiles/neural_cpp_lib.dir/src/nn/modules/module.cpp.o.d
+  FLAGS = -std=c++20 -Wall -Wextra
+  INCLUDES = -I/home/sachin/learning/neuralnetwork/neural-cpp/include
+  OBJECT_DIR = CMakeFiles/neural_cpp_lib.dir
+  OBJECT_FILE_DIR = CMakeFiles/neural_cpp_lib.dir/src/nn/modules
+  TARGET_SUPPORT_DIR = CMakeFiles/neural_cpp_lib.dir
+
+build CMakeFiles/neural_cpp_lib.dir/src/nn/modules/relu.cpp.o: CXX_COMPILER__neural_cpp_lib_unscanned_ /home/sachin/learning/neuralnetwork/neural-cpp/src/nn/modules/relu.cpp || cmake_object_order_depends_target_neural_cpp_lib
+  DEP_FILE = CMakeFiles/neural_cpp_lib.dir/src/nn/modules/relu.cpp.o.d
+  FLAGS = -std=c++20 -Wall -Wextra
+  INCLUDES = -I/home/sachin/learning/neuralnetwork/neural-cpp/include
+  OBJECT_DIR = CMakeFiles/neural_cpp_lib.dir
+  OBJECT_FILE_DIR = CMakeFiles/neural_cpp_lib.dir/src/nn/modules
+  TARGET_SUPPORT_DIR = CMakeFiles/neural_cpp_lib.dir
+
+build CMakeFiles/neural_cpp_lib.dir/src/nn/serialization.cpp.o: CXX_COMPILER__neural_cpp_lib_unscanned_ /home/sachin/learning/neuralnetwork/neural-cpp/src/nn/serialization.cpp || cmake_object_order_depends_target_neural_cpp_lib
+  DEP_FILE = CMakeFiles/neural_cpp_lib.dir/src/nn/serialization.cpp.o.d
+  FLAGS = -std=c++20 -Wall -Wextra
+  INCLUDES = -I/home/sachin/learning/neuralnetwork/neural-cpp/include
+  OBJECT_DIR = CMakeFiles/neural_cpp_lib.dir
+  OBJECT_FILE_DIR = CMakeFiles/neural_cpp_lib.dir/src/nn
+  TARGET_SUPPORT_DIR = CMakeFiles/neural_cpp_lib.dir
+
 build CMakeFiles/neural_cpp_lib.dir/src/nn/tensor.cpp.o: CXX_COMPILER__neural_cpp_lib_unscanned_ /home/sachin/learning/neuralnetwork/neural-cpp/src/nn/tensor.cpp || cmake_object_order_depends_target_neural_cpp_lib
   DEP_FILE = CMakeFiles/neural_cpp_lib.dir/src/nn/tensor.cpp.o.d
   FLAGS = -std=c++20 -Wall -Wextra
@@ -60,7 +100,7 @@ build CMakeFiles/neural_cpp_lib.dir/src/nn/tensor.cpp.o: CXX_COMPILER__neural_cp
 #############################################
 # Link the static library libneural_cpp_lib.a
 
-build libneural_cpp_lib.a: CXX_STATIC_LIBRARY_LINKER__neural_cpp_lib_ CMakeFiles/neural_cpp_lib.dir/src/nn/tensor.cpp.o
+build libneural_cpp_lib.a: CXX_STATIC_LIBRARY_LINKER__neural_cpp_lib_ CMakeFiles/neural_cpp_lib.dir/src/nn/modules/flatten.cpp.o CMakeFiles/neural_cpp_lib.dir/src/nn/modules/linear.cpp.o CMakeFiles/neural_cpp_lib.dir/src/nn/modules/module.cpp.o CMakeFiles/neural_cpp_lib.dir/src/nn/modules/relu.cpp.o CMakeFiles/neural_cpp_lib.dir/src/nn/serialization.cpp.o CMakeFiles/neural_cpp_lib.dir/src/nn/tensor.cpp.o
   OBJECT_DIR = CMakeFiles/neural_cpp_lib.dir
   POST_BUILD = :
   PRE_LINK = :

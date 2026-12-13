@@ -31,6 +31,11 @@ endif()
 file(GLOB_RECURSE NEW_GLOB LIST_DIRECTORIES false "/home/sachin/learning/neuralnetwork/neural-cpp/src/*.cpp")
 set(OLD_GLOB
   "/home/sachin/learning/neuralnetwork/neural-cpp/src/main.cpp"
+  "/home/sachin/learning/neuralnetwork/neural-cpp/src/nn/modules/flatten.cpp"
+  "/home/sachin/learning/neuralnetwork/neural-cpp/src/nn/modules/linear.cpp"
+  "/home/sachin/learning/neuralnetwork/neural-cpp/src/nn/modules/module.cpp"
+  "/home/sachin/learning/neuralnetwork/neural-cpp/src/nn/modules/relu.cpp"
+  "/home/sachin/learning/neuralnetwork/neural-cpp/src/nn/serialization.cpp"
   "/home/sachin/learning/neuralnetwork/neural-cpp/src/nn/tensor.cpp"
   )
 if(NOT "${NEW_GLOB}" STREQUAL "${OLD_GLOB}")

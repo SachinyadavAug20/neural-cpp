@@ -628,7 +628,13 @@ void Tensor::_backward()
 
 const bool &Tensor::requires_grad() const { return _requires_grad; };
 
+const std::vector<float> &Tensor::data() const { return _data; }
+
+std::vector<float> &Tensor::data() { return _data; }
+
 const std::vector<float> &Tensor::grad() const { return _grad; }
+
+std::vector<float> &Tensor::grad() { return _grad; }
 
 void Tensor::add_to_grad(const std::vector<float> &grad_update)
 {
@@ -663,6 +669,25 @@ void Tensor::_reset_graph_visit()
 }
 
 std::size_t Tensor::numel() const { return _data.size(); }
+
+std::size_t Tensor::argmax() const
+{
+    if (_shape.size() != 1 || _data.empty())
+    {
+        throw std::runtime_error("argmax() can only be called on a non-empty 1d tensor");
+    }
+    std::size_t max_index = 0;
+    float max_value = _data[0];
+    for (std::size_t i = 1; i < _data.size(); i++)
+    {
+        if (_data[i] > max_value)
+        {
+            max_value = _data[i];
+            max_index = i;
+        }
+    }
+    return max_index;
+}
 
 std::ostream &operator<<(std::ostream &os, const Tensor &obj)
 {

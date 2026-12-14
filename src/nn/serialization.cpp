@@ -13,7 +13,16 @@ const int MAGIC_NUMBER = 777;
 void save(const std::unordered_map<std::string, std::shared_ptr<Tensor>> &state_dict,
           const std::string &filename)
 {
+    std::filesystem::path path(filename);
+    if (path.has_parent_path())
+    {
+        std::filesystem::create_directories(path.parent_path());
+    }
     std::ofstream file(filename, std::ios::binary);
+    if (!file)
+    {
+        throw std::runtime_error("Could not open " + filename + " for writing");
+    }
     file.write(reinterpret_cast<const char *>(&MAGIC_NUMBER), sizeof(int));
     for (const auto &[weight_name, weight] : state_dict)
     {
@@ -46,7 +55,7 @@ std::unordered_map<std::string, std::shared_ptr<Tensor>> load(const std::string 
     file.read(reinterpret_cast<char *>(&magic), sizeof(int));
     if (magic != MAGIC_NUMBER)
     {
-        throw std::runtime_error("Bad fle format: wrong magic number");
+        throw std::runtime_error("Bad file format: wrong magic number");
     }
 
     while (file.peek() != EOF)

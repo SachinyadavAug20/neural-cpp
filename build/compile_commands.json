@@ -1,49 +1,79 @@
 [
 {
   "directory": "/home/sachin/learning/neuralnetwork/neural-cpp/build",
-  "command": "/usr/bin/c++ -I/home/sachin/learning/neuralnetwork/neural-cpp/include -std=c++20 -Wall -Wextra -o CMakeFiles/neural_cpp_lib.dir/src/nn/modules/flatten.cpp.o -c /home/sachin/learning/neuralnetwork/neural-cpp/src/nn/modules/flatten.cpp",
+  "command": "/usr/bin/c++ -I/home/sachin/learning/neuralnetwork/neural-cpp/include -O3 -DNDEBUG -std=c++20 -Wall -Wextra -o CMakeFiles/neural_cpp_lib.dir/src/nn/data/dataloader.cpp.o -c /home/sachin/learning/neuralnetwork/neural-cpp/src/nn/data/dataloader.cpp",
+  "file": "/home/sachin/learning/neuralnetwork/neural-cpp/src/nn/data/dataloader.cpp",
+  "output": "/home/sachin/learning/neuralnetwork/neural-cpp/build/CMakeFiles/neural_cpp_lib.dir/src/nn/data/dataloader.cpp.o"
+},
+{
+  "directory": "/home/sachin/learning/neuralnetwork/neural-cpp/build",
+  "command": "/usr/bin/c++ -I/home/sachin/learning/neuralnetwork/neural-cpp/include -O3 -DNDEBUG -std=c++20 -Wall -Wextra -o CMakeFiles/neural_cpp_lib.dir/src/nn/data/dataset.cpp.o -c /home/sachin/learning/neuralnetwork/neural-cpp/src/nn/data/dataset.cpp",
+  "file": "/home/sachin/learning/neuralnetwork/neural-cpp/src/nn/data/dataset.cpp",
+  "output": "/home/sachin/learning/neuralnetwork/neural-cpp/build/CMakeFiles/neural_cpp_lib.dir/src/nn/data/dataset.cpp.o"
+},
+{
+  "directory": "/home/sachin/learning/neuralnetwork/neural-cpp/build",
+  "command": "/usr/bin/c++ -I/home/sachin/learning/neuralnetwork/neural-cpp/include -O3 -DNDEBUG -std=c++20 -Wall -Wextra -o CMakeFiles/neural_cpp_lib.dir/src/nn/modules/flatten.cpp.o -c /home/sachin/learning/neuralnetwork/neural-cpp/src/nn/modules/flatten.cpp",
   "file": "/home/sachin/learning/neuralnetwork/neural-cpp/src/nn/modules/flatten.cpp",
   "output": "/home/sachin/learning/neuralnetwork/neural-cpp/build/CMakeFiles/neural_cpp_lib.dir/src/nn/modules/flatten.cpp.o"
 },
 {
   "directory": "/home/sachin/learning/neuralnetwork/neural-cpp/build",
-  "command": "/usr/bin/c++ -I/home/sachin/learning/neuralnetwork/neural-cpp/include -std=c++20 -Wall -Wextra -o CMakeFiles/neural_cpp_lib.dir/src/nn/modules/linear.cpp.o -c /home/sachin/learning/neuralnetwork/neural-cpp/src/nn/modules/linear.cpp",
+  "command": "/usr/bin/c++ -I/home/sachin/learning/neuralnetwork/neural-cpp/include -O3 -DNDEBUG -std=c++20 -Wall -Wextra -o CMakeFiles/neural_cpp_lib.dir/src/nn/modules/linear.cpp.o -c /home/sachin/learning/neuralnetwork/neural-cpp/src/nn/modules/linear.cpp",
   "file": "/home/sachin/learning/neuralnetwork/neural-cpp/src/nn/modules/linear.cpp",
   "output": "/home/sachin/learning/neuralnetwork/neural-cpp/build/CMakeFiles/neural_cpp_lib.dir/src/nn/modules/linear.cpp.o"
 },
 {
   "directory": "/home/sachin/learning/neuralnetwork/neural-cpp/build",
-  "command": "/usr/bin/c++ -I/home/sachin/learning/neuralnetwork/neural-cpp/include -std=c++20 -Wall -Wextra -o CMakeFiles/neural_cpp_lib.dir/src/nn/modules/module.cpp.o -c /home/sachin/learning/neuralnetwork/neural-cpp/src/nn/modules/module.cpp",
+  "command": "/usr/bin/c++ -I/home/sachin/learning/neuralnetwork/neural-cpp/include -O3 -DNDEBUG -std=c++20 -Wall -Wextra -o CMakeFiles/neural_cpp_lib.dir/src/nn/modules/loss.cpp.o -c /home/sachin/learning/neuralnetwork/neural-cpp/src/nn/modules/loss.cpp",
+  "file": "/home/sachin/learning/neuralnetwork/neural-cpp/src/nn/modules/loss.cpp",
+  "output": "/home/sachin/learning/neuralnetwork/neural-cpp/build/CMakeFiles/neural_cpp_lib.dir/src/nn/modules/loss.cpp.o"
+},
+{
+  "directory": "/home/sachin/learning/neuralnetwork/neural-cpp/build",
+  "command": "/usr/bin/c++ -I/home/sachin/learning/neuralnetwork/neural-cpp/include -O3 -DNDEBUG -std=c++20 -Wall -Wextra -o CMakeFiles/neural_cpp_lib.dir/src/nn/modules/module.cpp.o -c /home/sachin/learning/neuralnetwork/neural-cpp/src/nn/modules/module.cpp",
   "file": "/home/sachin/learning/neuralnetwork/neural-cpp/src/nn/modules/module.cpp",
   "output": "/home/sachin/learning/neuralnetwork/neural-cpp/build/CMakeFiles/neural_cpp_lib.dir/src/nn/modules/module.cpp.o"
 },
 {
   "directory": "/home/sachin/learning/neuralnetwork/neural-cpp/build",
-  "command": "/usr/bin/c++ -I/home/sachin/learning/neuralnetwork/neural-cpp/include -std=c++20 -Wall -Wextra -o CMakeFiles/neural_cpp_lib.dir/src/nn/modules/relu.cpp.o -c /home/sachin/learning/neuralnetwork/neural-cpp/src/nn/modules/relu.cpp",
+  "command": "/usr/bin/c++ -I/home/sachin/learning/neuralnetwork/neural-cpp/include -O3 -DNDEBUG -std=c++20 -Wall -Wextra -o CMakeFiles/neural_cpp_lib.dir/src/nn/modules/relu.cpp.o -c /home/sachin/learning/neuralnetwork/neural-cpp/src/nn/modules/relu.cpp",
   "file": "/home/sachin/learning/neuralnetwork/neural-cpp/src/nn/modules/relu.cpp",
   "output": "/home/sachin/learning/neuralnetwork/neural-cpp/build/CMakeFiles/neural_cpp_lib.dir/src/nn/modules/relu.cpp.o"
 },
 {
   "directory": "/home/sachin/learning/neuralnetwork/neural-cpp/build",
-  "command": "/usr/bin/c++ -I/home/sachin/learning/neuralnetwork/neural-cpp/include -std=c++20 -Wall -Wextra -o CMakeFiles/neural_cpp_lib.dir/src/nn/serialization.cpp.o -c /home/sachin/learning/neuralnetwork/neural-cpp/src/nn/serialization.cpp",
+  "command": "/usr/bin/c++ -I/home/sachin/learning/neuralnetwork/neural-cpp/include -O3 -DNDEBUG -std=c++20 -Wall -Wextra -o CMakeFiles/neural_cpp_lib.dir/src/nn/modules/softmax.cpp.o -c /home/sachin/learning/neuralnetwork/neural-cpp/src/nn/modules/softmax.cpp",
+  "file": "/home/sachin/learning/neuralnetwork/neural-cpp/src/nn/modules/softmax.cpp",
+  "output": "/home/sachin/learning/neuralnetwork/neural-cpp/build/CMakeFiles/neural_cpp_lib.dir/src/nn/modules/softmax.cpp.o"
+},
+{
+  "directory": "/home/sachin/learning/neuralnetwork/neural-cpp/build",
+  "command": "/usr/bin/c++ -I/home/sachin/learning/neuralnetwork/neural-cpp/include -O3 -DNDEBUG -std=c++20 -Wall -Wextra -o CMakeFiles/neural_cpp_lib.dir/src/nn/serialization.cpp.o -c /home/sachin/learning/neuralnetwork/neural-cpp/src/nn/serialization.cpp",
   "file": "/home/sachin/learning/neuralnetwork/neural-cpp/src/nn/serialization.cpp",
   "output": "/home/sachin/learning/neuralnetwork/neural-cpp/build/CMakeFiles/neural_cpp_lib.dir/src/nn/serialization.cpp.o"
 },
 {
   "directory": "/home/sachin/learning/neuralnetwork/neural-cpp/build",
-  "command": "/usr/bin/c++ -I/home/sachin/learning/neuralnetwork/neural-cpp/include -std=c++20 -Wall -Wextra -o CMakeFiles/neural_cpp_lib.dir/src/nn/tensor.cpp.o -c /home/sachin/learning/neuralnetwork/neural-cpp/src/nn/tensor.cpp",
+  "command": "/usr/bin/c++ -I/home/sachin/learning/neuralnetwork/neural-cpp/include -O3 -DNDEBUG -std=c++20 -Wall -Wextra -o CMakeFiles/neural_cpp_lib.dir/src/nn/sgd.cpp.o -c /home/sachin/learning/neuralnetwork/neural-cpp/src/nn/sgd.cpp",
+  "file": "/home/sachin/learning/neuralnetwork/neural-cpp/src/nn/sgd.cpp",
+  "output": "/home/sachin/learning/neuralnetwork/neural-cpp/build/CMakeFiles/neural_cpp_lib.dir/src/nn/sgd.cpp.o"
+},
+{
+  "directory": "/home/sachin/learning/neuralnetwork/neural-cpp/build",
+  "command": "/usr/bin/c++ -I/home/sachin/learning/neuralnetwork/neural-cpp/include -O3 -DNDEBUG -std=c++20 -Wall -Wextra -o CMakeFiles/neural_cpp_lib.dir/src/nn/tensor.cpp.o -c /home/sachin/learning/neuralnetwork/neural-cpp/src/nn/tensor.cpp",
   "file": "/home/sachin/learning/neuralnetwork/neural-cpp/src/nn/tensor.cpp",
   "output": "/home/sachin/learning/neuralnetwork/neural-cpp/build/CMakeFiles/neural_cpp_lib.dir/src/nn/tensor.cpp.o"
 },
 {
   "directory": "/home/sachin/learning/neuralnetwork/neural-cpp/build",
-  "command": "/usr/bin/c++ -I/home/sachin/learning/neuralnetwork/neural-cpp/include -std=c++20 -o CMakeFiles/neural_cpp.dir/src/main.cpp.o -c /home/sachin/learning/neuralnetwork/neural-cpp/src/main.cpp",
+  "command": "/usr/bin/c++ -I/home/sachin/learning/neuralnetwork/neural-cpp/include -O3 -DNDEBUG -std=c++20 -o CMakeFiles/neural_cpp.dir/src/main.cpp.o -c /home/sachin/learning/neuralnetwork/neural-cpp/src/main.cpp",
   "file": "/home/sachin/learning/neuralnetwork/neural-cpp/src/main.cpp",
   "output": "/home/sachin/learning/neuralnetwork/neural-cpp/build/CMakeFiles/neural_cpp.dir/src/main.cpp.o"
 },
 {
   "directory": "/home/sachin/learning/neuralnetwork/neural-cpp/build",
-  "command": "/usr/bin/c++ -DGTEST_LINKED_AS_SHARED_LIBRARY=1 -I/home/sachin/learning/neuralnetwork/neural-cpp/include -std=c++20 -Wall -Wextra -o CMakeFiles/neural_cpp_tests.dir/test/test.cpp.o -c /home/sachin/learning/neuralnetwork/neural-cpp/test/test.cpp",
+  "command": "/usr/bin/c++ -DGTEST_LINKED_AS_SHARED_LIBRARY=1 -I/home/sachin/learning/neuralnetwork/neural-cpp/include -O3 -DNDEBUG -std=c++20 -Wall -Wextra -o CMakeFiles/neural_cpp_tests.dir/test/test.cpp.o -c /home/sachin/learning/neuralnetwork/neural-cpp/test/test.cpp",
   "file": "/home/sachin/learning/neuralnetwork/neural-cpp/test/test.cpp",
   "output": "/home/sachin/learning/neuralnetwork/neural-cpp/build/CMakeFiles/neural_cpp_tests.dir/test/test.cpp.o"
 }

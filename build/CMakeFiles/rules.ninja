@@ -7,14 +7,14 @@
 
 # =============================================================================
 # Project: neural_cpp
-# Configurations: 
+# Configurations: Release
 # =============================================================================
 # =============================================================================
 
 #############################################
 # Rule for generating CXX dependencies.
 
-rule CXX_SCAN__neural_cpp_lib_
+rule CXX_SCAN__neural_cpp_lib_Release
   depfile = $DEP_FILE
   command = /usr/bin/c++ $DEFINES $INCLUDES $FLAGS -E -x c++ $in -MT $DYNDEP_INTERMEDIATE_FILE -MD -MF $DEP_FILE -fmodules-ts -fdeps-file=$DYNDEP_INTERMEDIATE_FILE -fdeps-target=$OBJ_FILE -fdeps-format=p1689r5 -o $PREPROCESSED_OUTPUT_FILE
   description = Scanning $in for CXX dependencies
@@ -23,7 +23,7 @@ rule CXX_SCAN__neural_cpp_lib_
 #############################################
 # Rule to generate ninja dyndep files for CXX.
 
-rule CXX_DYNDEP__neural_cpp_lib_
+rule CXX_DYNDEP__neural_cpp_lib_Release
   command = /usr/bin/cmake -E cmake_ninja_dyndep --tdi=CMakeFiles/neural_cpp_lib.dir/CXXDependInfo.json --lang=CXX --modmapfmt=gcc --dd=$out @$out.rsp
   description = Generating CXX dyndep file $out
   rspfile = $out.rsp
@@ -34,7 +34,7 @@ rule CXX_DYNDEP__neural_cpp_lib_
 #############################################
 # Rule for compiling CXX files.
 
-rule CXX_COMPILER__neural_cpp_lib_scanned_
+rule CXX_COMPILER__neural_cpp_lib_scanned_Release
   depfile = $DEP_FILE
   deps = gcc
   command = ${LAUNCHER}${CODE_CHECK}/usr/bin/c++ $DEFINES $INCLUDES $FLAGS -MD -MT $out -MF $DEP_FILE -fmodules-ts -fmodule-mapper=$DYNDEP_MODULE_MAP_FILE -MD -fdeps-format=p1689r5 -x c++ -o $out -c $in
@@ -44,7 +44,7 @@ rule CXX_COMPILER__neural_cpp_lib_scanned_
 #############################################
 # Rule for compiling CXX files.
 
-rule CXX_COMPILER__neural_cpp_lib_unscanned_
+rule CXX_COMPILER__neural_cpp_lib_unscanned_Release
   depfile = $DEP_FILE
   deps = gcc
   command = ${LAUNCHER}${CODE_CHECK}/usr/bin/c++ $DEFINES $INCLUDES $FLAGS -MD -MT $out -MF $DEP_FILE -o $out -c $in
@@ -54,7 +54,7 @@ rule CXX_COMPILER__neural_cpp_lib_unscanned_
 #############################################
 # Rule for linking CXX static library.
 
-rule CXX_STATIC_LIBRARY_LINKER__neural_cpp_lib_
+rule CXX_STATIC_LIBRARY_LINKER__neural_cpp_lib_Release
   command = $PRE_LINK && /usr/bin/cmake -E rm -f $TARGET_FILE && /usr/bin/ar qc $TARGET_FILE $LINK_FLAGS $in && /usr/bin/ranlib $TARGET_FILE && $POST_BUILD
   description = Linking CXX static library $TARGET_FILE
   restat = $RESTAT
@@ -63,7 +63,7 @@ rule CXX_STATIC_LIBRARY_LINKER__neural_cpp_lib_
 #############################################
 # Rule for generating CXX dependencies.
 
-rule CXX_SCAN__neural_cpp_
+rule CXX_SCAN__neural_cpp_Release
   depfile = $DEP_FILE
   command = /usr/bin/c++ $DEFINES $INCLUDES $FLAGS -E -x c++ $in -MT $DYNDEP_INTERMEDIATE_FILE -MD -MF $DEP_FILE -fmodules-ts -fdeps-file=$DYNDEP_INTERMEDIATE_FILE -fdeps-target=$OBJ_FILE -fdeps-format=p1689r5 -o $PREPROCESSED_OUTPUT_FILE
   description = Scanning $in for CXX dependencies
@@ -72,7 +72,7 @@ rule CXX_SCAN__neural_cpp_
 #############################################
 # Rule to generate ninja dyndep files for CXX.
 
-rule CXX_DYNDEP__neural_cpp_
+rule CXX_DYNDEP__neural_cpp_Release
   command = /usr/bin/cmake -E cmake_ninja_dyndep --tdi=CMakeFiles/neural_cpp.dir/CXXDependInfo.json --lang=CXX --modmapfmt=gcc --dd=$out @$out.rsp
   description = Generating CXX dyndep file $out
   rspfile = $out.rsp
@@ -83,7 +83,7 @@ rule CXX_DYNDEP__neural_cpp_
 #############################################
 # Rule for compiling CXX files.
 
-rule CXX_COMPILER__neural_cpp_scanned_
+rule CXX_COMPILER__neural_cpp_scanned_Release
   depfile = $DEP_FILE
   deps = gcc
   command = ${LAUNCHER}${CODE_CHECK}/usr/bin/c++ $DEFINES $INCLUDES $FLAGS -MD -MT $out -MF $DEP_FILE -fmodules-ts -fmodule-mapper=$DYNDEP_MODULE_MAP_FILE -MD -fdeps-format=p1689r5 -x c++ -o $out -c $in
@@ -93,7 +93,7 @@ rule CXX_COMPILER__neural_cpp_scanned_
 #############################################
 # Rule for compiling CXX files.
 
-rule CXX_COMPILER__neural_cpp_unscanned_
+rule CXX_COMPILER__neural_cpp_unscanned_Release
   depfile = $DEP_FILE
   deps = gcc
   command = ${LAUNCHER}${CODE_CHECK}/usr/bin/c++ $DEFINES $INCLUDES $FLAGS -MD -MT $out -MF $DEP_FILE -o $out -c $in
@@ -103,7 +103,7 @@ rule CXX_COMPILER__neural_cpp_unscanned_
 #############################################
 # Rule for linking CXX executable.
 
-rule CXX_EXECUTABLE_LINKER__neural_cpp_
+rule CXX_EXECUTABLE_LINKER__neural_cpp_Release
   depfile = $DEP_FILE
   deps = gcc
   command = $PRE_LINK && /usr/bin/c++ $FLAGS $LINK_FLAGS $in -o $TARGET_FILE $LINK_PATH $LINK_LIBRARIES && $POST_BUILD
@@ -114,7 +114,7 @@ rule CXX_EXECUTABLE_LINKER__neural_cpp_
 #############################################
 # Rule for generating CXX dependencies.
 
-rule CXX_SCAN__neural_cpp_tests_
+rule CXX_SCAN__neural_cpp_tests_Release
   depfile = $DEP_FILE
   command = /usr/bin/c++ $DEFINES $INCLUDES $FLAGS -E -x c++ $in -MT $DYNDEP_INTERMEDIATE_FILE -MD -MF $DEP_FILE -fmodules-ts -fdeps-file=$DYNDEP_INTERMEDIATE_FILE -fdeps-target=$OBJ_FILE -fdeps-format=p1689r5 -o $PREPROCESSED_OUTPUT_FILE
   description = Scanning $in for CXX dependencies
@@ -123,7 +123,7 @@ rule CXX_SCAN__neural_cpp_tests_
 #############################################
 # Rule to generate ninja dyndep files for CXX.
 
-rule CXX_DYNDEP__neural_cpp_tests_
+rule CXX_DYNDEP__neural_cpp_tests_Release
   command = /usr/bin/cmake -E cmake_ninja_dyndep --tdi=CMakeFiles/neural_cpp_tests.dir/CXXDependInfo.json --lang=CXX --modmapfmt=gcc --dd=$out @$out.rsp
   description = Generating CXX dyndep file $out
   rspfile = $out.rsp
@@ -134,7 +134,7 @@ rule CXX_DYNDEP__neural_cpp_tests_
 #############################################
 # Rule for compiling CXX files.
 
-rule CXX_COMPILER__neural_cpp_tests_scanned_
+rule CXX_COMPILER__neural_cpp_tests_scanned_Release
   depfile = $DEP_FILE
   deps = gcc
   command = ${LAUNCHER}${CODE_CHECK}/usr/bin/c++ $DEFINES $INCLUDES $FLAGS -MD -MT $out -MF $DEP_FILE -fmodules-ts -fmodule-mapper=$DYNDEP_MODULE_MAP_FILE -MD -fdeps-format=p1689r5 -x c++ -o $out -c $in
@@ -144,7 +144,7 @@ rule CXX_COMPILER__neural_cpp_tests_scanned_
 #############################################
 # Rule for compiling CXX files.
 
-rule CXX_COMPILER__neural_cpp_tests_unscanned_
+rule CXX_COMPILER__neural_cpp_tests_unscanned_Release
   depfile = $DEP_FILE
   deps = gcc
   command = ${LAUNCHER}${CODE_CHECK}/usr/bin/c++ $DEFINES $INCLUDES $FLAGS -MD -MT $out -MF $DEP_FILE -o $out -c $in
@@ -154,7 +154,7 @@ rule CXX_COMPILER__neural_cpp_tests_unscanned_
 #############################################
 # Rule for linking CXX executable.
 
-rule CXX_EXECUTABLE_LINKER__neural_cpp_tests_
+rule CXX_EXECUTABLE_LINKER__neural_cpp_tests_Release
   depfile = $DEP_FILE
   deps = gcc
   command = $PRE_LINK && /usr/bin/c++ $FLAGS $LINK_FLAGS $in -o $TARGET_FILE $LINK_PATH $LINK_LIBRARIES && $POST_BUILD
